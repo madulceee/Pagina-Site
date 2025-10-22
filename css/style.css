@@ -59,11 +59,17 @@ nav ul {
 }
 .Selecionar{
     background: transparent;
-    border: none;
+    border-radius: 5px;
+    height: 35px;
     padding: 10px;
     color: white;
 }
-button{
+
+option{
+    color: black;
+}
+
+input{
     display: flex;
     align-items: center;
     width: 600px;
