@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+
+nav{
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 30px;
+    list-style: none;
+}
+nav ul {
+    display: flex;
+    gap: 30px; /* espaço entre os itens */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imagemFundo{
+    width: 100vw;
+    height: 120dvh;
+    background-image: url('../img/img1.png');
+    background-size: 100% 100%;
+}
+.imagem-logo{
+    width: 100px;
+    padding: 10px;
+    display: flex;
+    justify-content: baseline;
+
+}
+.meio{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 100px;
+    list-style: none;
+    font-size: large;
+    font-style: inherit;
+}
+.lista{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+}
+.imgg{
+    width: 100px;
+}
+.Selecionar{
+    background: transparent;
+    border: none;
+    padding: 10px;
+    color: white;
+}
+button{
+    display: flex;
+    align-items: center;
+    width: 600px;
+    height: 40px;
+    background-color: rgb(180, 176, 176);
+    border: none;
+    border-radius: 5px;
+    margin-left: 440px;
+    margin-top: 80px;
+}
